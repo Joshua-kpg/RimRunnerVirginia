@@ -1890,6 +1890,18 @@
    "state": "applied",
    "winner": "away"
   },
+  "e3aefd4d-da7e-4b7f-9f6b-3f7340dd4145": {
+   "awayMp": "d7fb5f41-e97c-4496-b86e-1c08c628e031",
+   "awayScore": 60,
+   "date": "2026-11-29",
+   "forfeit": false,
+   "homeMp": "4d811f65-8691-4681-9eed-e1c1801edcf3",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "e47b26bb-ec28-4d69-98fd-900ad853b781": {
    "awayMp": "2cd5b502-241b-4541-93e6-e8b5822cc5d4",
    "awayScore": 56,
