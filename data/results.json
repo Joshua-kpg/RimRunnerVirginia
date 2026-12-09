@@ -1,6 +1,19 @@
 {
  "about": "RimRunnerVirginia 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "007feb86-3fbb-486c-b1d9-a5f6c0a69ede": {
+   "awayMp": "99a715a8-783b-490f-b567-cfeddf19b548",
+   "awayScore": 42,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0643",
+   "homeMp": "9587d11d-60fe-4997-a187-e1945ec6ae02",
+   "homeScore": 50,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "0080995c-d46a-4237-a8e0-042d97739479": {
    "awayMp": "098757ea-87f8-4b78-b321-f18e66cf5992",
    "awayScore": 58,
@@ -9,6 +22,19 @@
    "gameId": "va26-0298",
    "homeMp": "88b7d979-66e0-4744-baba-2293bff7874a",
    "homeScore": 71,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "00975d56-2a27-4c7b-b5c4-2d462d5376cb": {
+   "awayMp": "edf96c03-a24f-4b7d-894f-afea7b3bc6f0",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0644",
+   "homeMp": "48b9d825-9613-4269-b4e0-00ef50c6337e",
+   "homeScore": 87,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -117,6 +143,19 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "home"
+  },
+  "030e3e91-adf3-4352-9dc9-b8689441892c": {
+   "awayMp": "8a6fba33-1de5-4b46-a0e2-4548377f4174",
+   "awayScore": 78,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0571",
+   "homeMp": "3fbf06f6-d693-4dea-8fe4-c85350e673fb",
+   "homeScore": 65,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
   },
   "03b07956-7936-42ba-aed0-d3f0ce4131f6": {
    "awayMp": "e790e9fc-74f8-47de-b04c-4db9076d6d30",
@@ -472,6 +511,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "0dc55e64-82fc-403c-b22c-f3af4e3a5882": {
+   "awayMp": "3bc28df5-3e45-49c6-b4e1-cc6caedf0b13",
+   "awayScore": 65,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0572",
+   "homeMp": "29db408e-bafb-4a9d-8a59-1232c3a0664a",
+   "homeScore": 59,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "0df85eec-c370-4154-9dbb-57ba2b007168": {
    "awayMp": "f457b61c-2c46-48e9-9401-adf65e119c00",
    "awayScore": 43,
@@ -791,6 +843,18 @@
    "verified": true,
    "winner": "home"
   },
+  "1647e4af-1a23-4ce1-9b00-723a20a9fe3d": {
+   "awayMp": "03b17fb7-7cb0-4e87-b356-420397a2b827",
+   "awayScore": 65,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "a700c324-32c0-46ad-9ead-7b15bc77dbbb",
+   "homeScore": 74,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "166fbab8-5f87-4a7e-9620-300783e48ebc": {
    "awayMp": "98260602-b0a3-4f0d-ae6c-64df6713420b",
    "awayScore": 55,
@@ -1019,6 +1083,18 @@
    "state": "applied",
    "winner": "away"
   },
+  "1c26dd81-abbb-4fbf-b9ff-dd90bd0a92dd": {
+   "awayMp": "1fa09aea-13ae-4f68-a204-4cedc7e91929",
+   "awayScore": 24,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "homeMp": "0dc48dce-6fef-4dd6-b69c-64e2335f0472",
+   "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "1c3241c0-4b3e-4083-b069-1e3f3db46f71": {
    "awayMp": "834aaedc-5781-4e4c-b208-95047a7aecd7",
    "awayScore": 50,
@@ -1200,6 +1276,18 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "210e7763-df3b-41da-9267-7855d455bba9": {
+   "awayMp": "a6c3e255-0144-4a60-af4b-7a6fccf61329",
+   "awayScore": 70,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "8ff0380e-ff60-4537-a079-0bdc0f0b7400",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "2140af0b-cebc-44a3-b24e-997bebe5827f": {
    "awayMp": "45bc5245-4142-49c5-9bb8-a1f27fb50d7b",
    "awayScore": 69,
@@ -1297,6 +1385,18 @@
    "forfeit": false,
    "homeMp": "1f9b7d6e-e281-46f6-984d-42ff805b1483",
    "homeScore": 36,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "22a0b09d-e757-4992-8980-8177488ac62a": {
+   "awayMp": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
+   "awayScore": 41,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "3c4923ad-a4b3-4552-a945-9c5d798999e7",
+   "homeScore": 75,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
@@ -1535,6 +1635,31 @@
    "state": "applied",
    "winner": "home"
   },
+  "289e5e10-6a3b-4e70-afbf-a85963b35042": {
+   "awayMp": "9b19a3ec-1491-4dd2-8227-13a4bf89bf16",
+   "awayScore": 62,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0573",
+   "homeMp": "99b44e68-1811-4162-807e-0a4dde25ebab",
+   "homeScore": 52,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "28ee8ab0-dd84-451a-a8b8-1fe39da2e080": {
+   "awayMp": "4e4a4a63-c5e2-4646-b5dd-97f3988e15fd",
+   "awayScore": 58,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "e7e59eca-2b2d-4abe-b91a-638a6a7cb434",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "297c5c8e-cc95-4083-9e12-8ad93c229198": {
    "awayMp": "ae414735-ec93-4160-8d0e-ae8d44b33f89",
    "awayScore": 30,
@@ -1543,6 +1668,19 @@
    "gameId": "va26-0018",
    "homeMp": "2cd5b502-241b-4541-93e6-e8b5822cc5d4",
    "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "29cdc1e8-d14e-4c8c-b81c-7ca24d9bbe52": {
+   "awayMp": "96bd1999-2d1b-4ceb-83d7-69ab35d515df",
+   "awayScore": 58,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0594",
+   "homeMp": "9b505e19-4cd9-4a35-aae3-08f09f510185",
+   "homeScore": 61,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -1561,6 +1699,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "2a63517e-13cd-4831-bc7f-0e6077cf3b05": {
+   "awayMp": "b5ce55ef-6ff3-462c-9583-c1326bfa4728",
+   "awayScore": 46,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0581",
+   "homeMp": "6dfef59c-216d-435c-9faa-b90842f69831",
+   "homeScore": 65,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "2ad779d2-c79f-4164-9552-390c321fd47f": {
    "awayMp": "45336055-a5c1-420f-9aac-4e501cef3270",
    "awayScore": 90,
@@ -1573,6 +1724,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "2afc011d-5a82-4205-980c-f755b4774070": {
+   "awayMp": "9ce7d67c-670a-4d9f-84e0-f76abca95085",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0596",
+   "homeMp": "094fdcb7-2ca3-4ed9-8f2f-0141f9b6ee8d",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "2bc4d622-901b-4592-a2a0-7b56a2905b63": {
    "awayMp": "01dc9f14-e8ac-497c-8393-12e9c6d19d6f",
@@ -1714,6 +1878,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "33699f37-37a1-4885-824e-aa9a15f0c6b5": {
+   "awayMp": "8a12a94d-90d6-45a3-8891-6956c56f4ca1",
+   "awayScore": 68,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0646",
+   "homeMp": "68fd3510-4557-4ef6-a6fa-c60ef82c904c",
+   "homeScore": 77,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "33ab73ce-9523-467b-b8ef-af4c95bd6ba0": {
    "awayMp": "88496cb8-505e-4a70-94b7-3d95b3f8e8d2",
    "awayScore": 58,
@@ -1805,6 +1982,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "35e07eaf-2b86-4824-a1a5-5e6db574c3a1": {
+   "awayMp": "5aac7770-2db8-4564-a73d-1cc988a10db6",
+   "awayScore": 52,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0563",
+   "homeMp": "375c42f2-b5df-4980-8e90-479f40612c22",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "363d4820-9b20-4d8c-a6c0-3c8b2d54ba34": {
    "awayMp": "c545a89e-8c5e-444d-8b96-aacb9f0c47e4",
    "awayScore": 41,
@@ -1844,6 +2034,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "36c57df1-770d-4d74-adc6-179b7da6f5af": {
+   "awayMp": "066458ab-64b6-4f6a-a07b-0e70d3301bce",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0637",
+   "homeMp": "f5df33ce-578a-4074-993f-a8a691ebf332",
+   "homeScore": 108,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "36ca8dab-547e-4f14-bc6b-42a563abc676": {
    "awayMp": "79a1c6ba-eeaf-41fe-9a89-940c0dc03103",
    "awayScore": 55,
@@ -1852,6 +2055,19 @@
    "gameId": "va26-0386",
    "homeMp": "46c2998e-460d-47e9-a4d5-534f2b8f1d31",
    "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "3734e3f9-da90-4a5d-9bba-64d2cd854e7b": {
+   "awayMp": "2cd5b502-241b-4541-93e6-e8b5822cc5d4",
+   "awayScore": 51,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0582",
+   "homeMp": "ef3558f7-a52d-434a-af09-7d5fb37b2438",
+   "homeScore": 68,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -2011,6 +2227,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "39bcf027-5b97-422c-91ee-0ed37e100946": {
+   "awayMp": "6ae14c6a-cb3e-488b-af83-9f79a6ea90b3",
+   "awayScore": 54,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "542ab87f-b55b-4fb2-9236-aecac8b66ee1",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "3a8265a5-4fa5-4f67-a249-f21c02ac1c64": {
    "awayMp": "c15b7ca2-7dff-4a34-9c61-e9c15a960877",
    "awayScore": 48,
@@ -2075,6 +2303,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "3bd1d61f-0298-4152-849f-faf11b7e7154": {
+   "awayMp": "483ddcbd-e1cb-48db-b7e2-cfafb6ed6737",
+   "awayScore": 47,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0647",
+   "homeMp": "f10907e7-8b53-4e14-9cc1-7b0ebb3d4ad7",
+   "homeScore": 63,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "3d2e7e0a-45f8-40bf-9d91-f26818fe2d79": {
    "awayMp": "e0d7bcf0-0651-4cf9-bc6e-05cec972e313",
@@ -2193,6 +2434,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "41c8ad63-96cc-4079-a1ca-812ab5a268d1": {
+   "awayMp": "d15730e0-54d9-4ab9-a44a-7f3613aa004b",
+   "awayScore": 65,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0597",
+   "homeMp": "94b9c7e7-d769-449a-837a-0d5e2f305863",
+   "homeScore": 69,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "4296c8dc-e987-4caa-9e73-9e29de9f2ad8": {
    "awayMp": "059f6a12-3366-4f82-89d4-70920fd3a92b",
    "awayScore": 61,
@@ -2230,6 +2484,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "43d20774-ba72-45b9-ba47-5f95718f4310": {
+   "awayMp": "39164345-c72d-4576-bbaf-413ae7d6557e",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0648",
+   "homeMp": "fcf0c136-279f-42bf-8e5e-f28ceb52b79c",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "43e33400-daba-49ac-bae0-c10ad0ee6b02": {
    "awayMp": "1dbace7d-754d-4b73-b0e6-d49eb6440d3f",
@@ -2311,6 +2578,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "46da7366-f60b-4bab-b9f4-0b08267da07a": {
+   "awayMp": "f58306b9-8ca2-4439-901f-935c33a61f41",
+   "awayScore": 41,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0598",
+   "homeMp": "9afd5b36-0e34-42c8-baa7-93b9d8110058",
+   "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "4708e86b-6d46-4db8-bbd3-a71515fe9352": {
    "awayMp": "615ee330-18da-47b3-bc81-3bc8f3b33d32",
    "awayScore": 57,
@@ -2373,6 +2653,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "49c3846c-b798-4839-9d8c-675af41c939b": {
+   "awayMp": "f1d301bc-323b-47c2-8d39-036a74cf344d",
+   "awayScore": 22,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0583",
+   "homeMp": "dc447ba3-4a34-4cdc-9d6b-6080f1fb1ee3",
+   "homeScore": 59,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "49f83360-f1e6-4240-83e1-78adfe9053dc": {
    "awayMp": "9d30076c-3cbc-4364-87b5-ed9b15aecad6",
@@ -2474,6 +2767,19 @@
    "gameId": "va26-0140",
    "homeMp": "68f14b92-da54-41c5-b0cf-1167a9797ab3",
    "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "4c0568a5-cc34-476d-98f7-8ef627adb6a8": {
+   "awayMp": "6ac3e6a3-9d47-4496-93d0-c9bcad05391f",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0599",
+   "homeMp": "5d7bb5d3-142f-431c-8253-37589004909f",
+   "homeScore": 46,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -2607,6 +2913,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "50177457-b5fe-4a09-af3a-64b6e9e5c9ab": {
+   "awayMp": "4d653303-db1f-47d1-b9d6-922d01e00963",
+   "awayScore": 49,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0600",
+   "homeMp": "449ca5d1-0e91-430c-a910-90a2d2d7db1a",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "5032ff7f-8603-4edf-ba22-e5a0b8c50379": {
    "awayMp": "9b19a3ec-1491-4dd2-8227-13a4bf89bf16",
    "awayScore": 36,
@@ -2712,6 +3031,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "5245f883-a7eb-42fd-bd5c-13f043921724": {
+   "awayMp": "700e7f37-5a9b-446c-ab66-8b89a823a7c8",
+   "awayScore": 47,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0601",
+   "homeMp": "081ae528-0f45-4436-ac93-2d29ca3d033e",
+   "homeScore": 86,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "52e8cd53-e530-4ace-910c-d16c527b202f": {
    "awayMp": "63482fc2-8471-481c-bb03-0dd646fc29ba",
    "awayScore": 25,
@@ -2720,6 +3052,19 @@
    "gameId": "va26-0461",
    "homeMp": "ed58ef86-4264-40b6-83e2-6dca79218256",
    "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "536d2ee3-0f83-49af-9174-2f190c9856de": {
+   "awayMp": "45a656bc-e685-4249-9c53-6446a5208885",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0602",
+   "homeMp": "29d0477e-c6b6-4af5-88da-a183bbfeb86a",
+   "homeScore": 62,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -2789,6 +3134,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "552860b6-44bf-45cf-bd82-095816954360": {
+   "awayMp": "64024632-150c-42e9-a22a-eebb215549ef",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0584",
+   "homeMp": "65de34be-92c7-4414-9454-276529adfd47",
+   "homeScore": 74,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "563135c7-4597-4789-804f-6b9b363d9375": {
    "awayMp": "3f22453a-9800-48f8-a374-ccc045104713",
    "awayScore": 48,
@@ -2801,6 +3159,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "564dfb72-61f4-4b13-a900-e28a11e88ca0": {
+   "awayMp": "e2ede800-edb1-44e7-8602-f716db08c187",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0564",
+   "homeMp": "28df0957-ee77-445c-8edf-ff6b2f2b302d",
+   "homeScore": 51,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
   },
   "57070a82-2f02-4f77-a440-a7e2999de72d": {
    "awayMp": "fb1b7a66-d7e4-4610-b26a-9fcd0e532240",
@@ -2855,6 +3226,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "57fc88f7-31e4-4451-92f7-981cecb833f0": {
+   "awayMp": "e2ad8b6f-336c-4716-840f-7b36772843d8",
+   "awayScore": 26,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0638",
+   "homeMp": "80221010-9996-4f66-a0e6-e734bd43096f",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "582b7627-a3eb-4178-ae10-98d4531c8a0a": {
    "awayMp": "23f934a6-897f-40d7-a71c-7dc52a5a2849",
    "awayScore": 51,
@@ -2892,6 +3276,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "590c5ae5-efab-4c35-8457-e609ed60a8dc": {
+   "awayMp": "a18186f7-707f-4d0b-957f-aaf127534375",
+   "awayScore": 29,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "66f8700d-6ebe-4cb2-88fb-6cb8619776ed",
+   "homeScore": 97,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "59102a99-0936-45b6-9fed-11d09b4bb162": {
    "awayMp": "449ca5d1-0e91-430c-a910-90a2d2d7db1a",
@@ -2951,6 +3347,19 @@
    "gameId": "va26-0308",
    "homeMp": "a700c324-32c0-46ad-9ead-7b15bc77dbbb",
    "homeScore": 51,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "5b696894-dbf3-4ee9-a9b4-555abd873838": {
+   "awayMp": "64c3d32c-3bc5-4ab7-ba77-4a84e77816fe",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0585",
+   "homeMp": "969db50c-b130-4f03-853f-aadcc47d406c",
+   "homeScore": 74,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -3062,6 +3471,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "5fbe0840-c889-4445-a306-7735b7781488": {
+   "awayMp": "8cbfa477-61c5-4544-9490-9004066a2024",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0565",
+   "homeMp": "781bb435-1b43-484f-98fa-b7a5ecb9820e",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "6041b8f0-7b2f-4675-ab68-87983a57c34a": {
    "awayMp": "3d245b4e-4e51-4a55-9391-4d3dc5d192a8",
    "awayScore": 56,
@@ -3110,6 +3532,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "away"
+  },
+  "61061734-95d8-4466-8be4-36344448b136": {
+   "awayMp": "fb1b7a66-d7e4-4610-b26a-9fcd0e532240",
+   "awayScore": 62,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0566",
+   "homeMp": "dbb5e62f-8247-4d67-8162-4d3cd450f2bc",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "away"
   },
   "62be8d27-1802-4a55-8175-7668bb46e44a": {
@@ -3170,6 +3605,32 @@
    "gameId": "va26-0392",
    "homeMp": "e2ede800-edb1-44e7-8602-f716db08c187",
    "homeScore": 29,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "643e602f-1716-4715-a1d2-b501859ed8f9": {
+   "awayMp": "eaf17c74-3217-4e86-9cb2-a45f2e99f7e0",
+   "awayScore": 43,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0649",
+   "homeMp": "8c0d84e5-a2c0-4cca-9928-3ec7341373b5",
+   "homeScore": 83,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "6446a13f-f597-43e6-9dbd-d110502a8d05": {
+   "awayMp": "e0d7bcf0-0651-4cf9-bc6e-05cec972e313",
+   "awayScore": 48,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0661",
+   "homeMp": "09dca91f-24c5-485e-8555-720339eac291",
+   "homeScore": 85,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -3263,6 +3724,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "66635b72-7756-4f1a-8483-4616e645a8e4": {
+   "awayMp": "88a4aced-8ba0-487e-9ee6-c3157d261a0c",
+   "awayScore": 74,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0603",
+   "homeMp": "0f838920-9863-4ecd-be7a-5e37702f31a0",
+   "homeScore": 72,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
   },
   "66b32395-7849-4f8a-89f9-6f1c3f77632a": {
    "awayMp": "1963b244-b5d7-4d82-b969-4296ab42682b",
@@ -3437,6 +3911,18 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "home"
+  },
+  "6aabd1ba-a11d-45c9-afcf-b6715c311d9c": {
+   "awayMp": "54f4470d-cdea-45b4-a1bf-3d01090fed37",
+   "awayScore": 71,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "23d6feb3-53e4-445a-bf0e-9b4962a815e9",
+   "homeScore": 41,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "6ab8fc95-cad6-4779-b1eb-c74711edd2ec": {
    "awayMp": "081ae528-0f45-4436-ac93-2d29ca3d033e",
@@ -3658,6 +4144,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "7065de04-b2e6-4c2a-b6a2-a511eb1d0995": {
+   "awayMp": "078fd5d0-1f31-4e8a-9ae5-68f92ce194d5",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0650",
+   "homeMp": "0bc105f2-f779-4534-a8db-77bbaa95f64a",
+   "homeScore": 60,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "707b7796-099d-49c2-a09d-1937f26d30b4": {
    "awayMp": "a5521705-9082-4965-9159-7e46e118ac85",
    "awayScore": 66,
@@ -3710,6 +4209,19 @@
    "verified": true,
    "winner": "away"
   },
+  "718d85c0-99b6-44f3-a89c-35addbf21ab3": {
+   "awayMp": "1381b2f2-70b2-4601-8757-7cbb26a8f39b",
+   "awayScore": 51,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0604",
+   "homeMp": "e790e9fc-74f8-47de-b04c-4db9076d6d30",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "71fdd129-4e41-4f83-8a52-8900bf0bb99d": {
    "awayMp": "86998eee-57c4-4476-9620-bac3cc49ffa6",
    "awayScore": 58,
@@ -3756,6 +4268,19 @@
    "gameId": "va26-0270",
    "homeMp": "a987cff4-725e-4d11-bd38-eb80f09b0e4c",
    "homeScore": 53,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "73375638-bea1-44cc-814a-cdcc180fa3bf": {
+   "awayMp": "3ab6c8ed-e855-43ac-8e46-b87bd512c740",
+   "awayScore": 63,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0606",
+   "homeMp": "69d05769-9457-4977-8f0c-37bbabdd401d",
+   "homeScore": 54,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -3892,6 +4417,31 @@
    "state": "applied",
    "winner": "home"
   },
+  "7657d805-37d7-4f10-8534-68c6b56fcc34": {
+   "awayMp": "bb8e3f1e-6cbd-416a-8d07-73bd018eaace",
+   "awayScore": 60,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "718aede4-faa8-44cf-9119-e19c69d8e738",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "7667782e-3307-4e30-bcfa-6c2b7dacde1b": {
+   "awayMp": "e96cedc7-c2cd-45a2-bfa4-4a8d3eb8e319",
+   "awayScore": 60,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0639",
+   "homeMp": "d21e7689-c8ee-4591-bab4-d524a06b8526",
+   "homeScore": 49,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "782c0b07-ed6f-4b66-87c9-a5cb06358dc3": {
    "awayMp": "9250461c-ebbb-47ab-b72f-b177bf86e884",
    "awayScore": 69,
@@ -3903,6 +4453,32 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "78e0943d-f387-459b-9824-05508163c284": {
+   "awayMp": "615ee330-18da-47b3-bc81-3bc8f3b33d32",
+   "awayScore": 49,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0586",
+   "homeMp": "558f26f2-5aa1-4c71-bb70-9e608b2f5aa7",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "79fbec0e-a4a3-4b38-8d43-284cb2bed40a": {
+   "awayMp": "f3a09932-8c04-42de-afdb-ac8bf0a35ced",
+   "awayScore": 67,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0651",
+   "homeMp": "6a579cc1-6231-4263-add2-42db6d10afdb",
+   "homeScore": 84,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "7a802b88-024c-4825-8c74-58dd2dfca2bd": {
    "awayMp": "4d005517-0195-4cb5-8d19-4715887a9448",
@@ -3929,6 +4505,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "7ab93da7-97f1-4026-aad7-54fddc62483f": {
+   "awayMp": "e310a62d-2551-4ffb-9522-53400f5cd838",
+   "awayScore": 66,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0652",
+   "homeMp": "3cf44744-a4b0-4bc1-a75d-bac78cb30dba",
+   "homeScore": 70,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "7b058198-85dd-4652-b0e0-01c8cf4212ca": {
    "awayMp": "9803f92f-51a4-4479-b1d5-54fc2fe1a797",
@@ -3991,6 +4580,32 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "7d882d63-a4b0-4436-b783-3efc784a32ce": {
+   "awayMp": "2ad3f265-2180-46a5-bc78-26aae6116204",
+   "awayScore": 47,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0561",
+   "homeMp": "c62e484e-83b1-dc11-a4ac-00188b46741e",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "7d8a6ef7-0db6-4b86-9f65-d8bfc05077b6": {
+   "awayMp": "27ba900e-0eb2-4d4c-b358-aa69029b9006",
+   "awayScore": 24,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0607",
+   "homeMp": "92c9d5df-8c54-41ac-808c-29c9144bfbdf",
+   "homeScore": 93,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "7e11e425-44de-4f72-933d-4e661fd0960f": {
    "awayMp": "eb71a974-b408-4860-9598-eff2e307dd4c",
@@ -4333,6 +4948,19 @@
    "verified": true,
    "winner": "away"
   },
+  "849a49ab-2e1d-4c98-9caa-4233f86f64f9": {
+   "awayMp": "24342b7f-0b28-42fd-a2c6-32db01fef492",
+   "awayScore": 53,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0608",
+   "homeMp": "1db14ce7-092b-4ed0-8052-33d715e9bc8a",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "8587f4aa-55e5-409c-bb4d-010024f6ec89": {
    "awayMp": "3cf44744-a4b0-4bc1-a75d-bac78cb30dba",
    "awayScore": 49,
@@ -4341,6 +4969,19 @@
    "gameId": "va26-0354",
    "homeMp": "640043ef-5967-4e88-9b91-707f7f0ddc81",
    "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "85b01469-57a4-455b-acec-bbc9690e6166": {
+   "awayMp": "cfc905b6-b944-4c69-a206-0afcdb7dec09",
+   "awayScore": 52,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0575",
+   "homeMp": "4721380d-10c7-4286-a40b-938488b4f28d",
+   "homeScore": 95,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4395,6 +5036,19 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "87e44aa2-cf23-465f-943a-442de33a384e": {
+   "awayMp": "26023312-d8d8-4952-ba2a-9a4e03595203",
+   "awayScore": 47,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0640",
+   "homeMp": "5314d638-9571-4f7e-8c1a-5ca99b3a9e0b",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "886abc37-8b32-4ee5-820c-d79bf7d1fcc8": {
    "awayMp": "b6cf97bc-a324-4c1a-90e5-0e75f34eb7d7",
@@ -4458,6 +5112,19 @@
    "gameId": "va26-0548",
    "homeMp": "ac3d781b-c125-4ab8-ab63-5d94db220aae",
    "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "89d66f9d-44c9-4c1b-85d5-36f8a3b18119": {
+   "awayMp": "f362f748-3ed7-4d43-a67a-b25c05aae059",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0609",
+   "homeMp": "fd777d29-e55b-4dfa-b312-1fd44885fbda",
+   "homeScore": 54,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4539,6 +5206,19 @@
    "gameId": "va26-0313",
    "homeMp": "f3a09932-8c04-42de-afdb-ac8bf0a35ced",
    "homeScore": 81,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "8b8f0514-2fa3-490f-b543-dcd29763c899": {
+   "awayMp": "46c2998e-460d-47e9-a4d5-534f2b8f1d31",
+   "awayScore": 65,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0610",
+   "homeMp": "fbf41a49-1042-4f56-9765-9284853725e4",
+   "homeScore": 70,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4686,6 +5366,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "8e3dbe85-3ac0-459a-9103-ed573163c913": {
+   "awayMp": "963da9b2-82ab-4016-85e0-6dd1635be30c",
+   "awayScore": 60,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0588",
+   "homeMp": "f2c5159b-0516-4886-8efc-912d4a4ca950",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "8e45a5b3-559d-4619-9cd7-8961c343782b": {
    "awayMp": "89379f4f-1791-4c00-a157-a829eab47ddd",
    "awayScore": 71,
@@ -4707,6 +5400,19 @@
    "gameId": "va26-0314",
    "homeMp": "fbf41a49-1042-4f56-9765-9284853725e4",
    "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "8e900d6e-bf4b-44cc-9be7-42516e3fff87": {
+   "awayMp": "1dbace7d-754d-4b73-b0e6-d49eb6440d3f",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0611",
+   "homeMp": "e0db8d05-53d2-4c7d-922a-1b623771c051",
+   "homeScore": 88,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4776,6 +5482,18 @@
    "state": "applied",
    "winner": "away"
   },
+  "8fc34709-d636-49df-ba44-a9525511c5c9": {
+   "awayMp": "f0d82e69-dabf-44e0-a131-32581fac97dc",
+   "awayScore": 60,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "1c3ccc31-4ddf-40e7-8700-070f311148b4",
+   "homeScore": 72,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "906810ad-cb06-4fd5-b91c-e16acbff0da7": {
    "awayMp": "897e2baa-2f99-453e-bb33-d063aa488c2c",
    "awayScore": 54,
@@ -4814,6 +5532,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "9158eb7a-be90-4c0c-a7a2-c5b7a22df688": {
+   "awayMp": "964f392a-9a7e-4309-b4dc-1240202bbd2c",
+   "awayScore": 58,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0653",
+   "homeMp": "cdd78434-45f5-4539-baf1-fbf4994b9e61",
+   "homeScore": 62,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "91704108-9d42-4b6c-8268-7db21ffaf6f7": {
    "awayMp": "e2e2abc2-fc37-4b51-be4c-94d26ca587dd",
    "awayScore": 27,
@@ -4840,6 +5571,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "92b66af0-2808-4c9d-8da9-f877f2f812cc": {
+   "awayMp": "d6239bed-72b3-4d07-b3e4-d02fee6693a4",
+   "awayScore": 58,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0567",
+   "homeMp": "c0c75bdd-4b99-4405-b5fd-0435b4d41be3",
+   "homeScore": 43,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "92bcfae0-72ef-488b-ae71-726eb683ea05": {
    "awayMp": "61c6bd2b-0032-4b77-a4af-90d826a667c8",
    "awayScore": 33,
@@ -4848,6 +5592,19 @@
    "gameId": "va26-0338",
    "homeMp": "0ce91b02-36e9-4b19-abf1-5cc5d1646950",
    "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "92da4677-fbbb-4750-8c55-f1ea849466e9": {
+   "awayMp": "1f9b7d6e-e281-46f6-984d-42ff805b1483",
+   "awayScore": 34,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0612",
+   "homeMp": "45bc5245-4142-49c5-9bb8-a1f27fb50d7b",
+   "homeScore": 84,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -5021,6 +5778,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "96c9ddeb-3b83-4fc8-855f-c8cc9c1c9020": {
+   "awayMp": "3a9b2a37-dac9-4c59-9cb6-45731959a9ea",
+   "awayScore": 54,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "4c39d2e8-d972-41df-bae4-ee34ce3eaf6e",
+   "homeScore": 60,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "96d9147b-78e0-42b4-8283-1361dad342fb": {
    "awayMp": "1c3ccc31-4ddf-40e7-8700-070f311148b4",
    "awayScore": 87,
@@ -5101,6 +5870,19 @@
    "verified": true,
    "winner": "home"
   },
+  "9747cca5-e873-4c3e-9f7c-cba629c608f7": {
+   "awayMp": "15bd3520-ecdb-4e26-8b6c-caa4c746c14e",
+   "awayScore": 103,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "va26-0522",
+   "homeMp": "e38c02f3-cff8-47d5-88b3-a03b85e67b41",
+   "homeScore": 28,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "977f754c-0395-493b-96c2-fe0ee264521f": {
    "awayMp": "7fb1138f-7118-4632-af18-78fe7ba85f10",
    "awayScore": 58,
@@ -5122,6 +5904,19 @@
    "gameId": "va26-0316",
    "homeMp": "f2f44d27-9fd9-4e9b-bbe3-9544f570ad13",
    "homeScore": 58,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "97b6e68e-7d43-4d5d-a4d8-f0294d526475": {
+   "awayMp": "a032c62f-555a-49b8-94b5-4765ffbe8f9a",
+   "awayScore": 83,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0613",
+   "homeMp": "15bd3520-ecdb-4e26-8b6c-caa4c746c14e",
+   "homeScore": 89,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -5216,6 +6011,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "9ae85cc4-4fb7-4386-8d58-9423da0793fa": {
+   "awayMp": "7d3fc3f9-9d27-44d9-a669-c8a0fecef50c",
+   "awayScore": 57,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0614",
+   "homeMp": "cb9110c4-eb40-491c-afea-21fef7320349",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "9b16e15e-8a6b-42a1-a89e-756df25e2902": {
    "awayMp": "a3d10cc3-e17a-4db5-96c7-a5a3705658b8",
    "awayScore": 61,
@@ -5241,6 +6049,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "9b6679ab-2b06-4244-a838-d9d993f56c94": {
+   "awayMp": "f2f06c08-e996-44c0-a0bb-34584ce149a0",
+   "awayScore": 74,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "7ed205e8-ea9a-441d-8f9f-aa21687187d9",
+   "homeScore": 86,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "9bfbc896-34f7-4ca3-b7c4-994aa0c0e4ad": {
    "awayMp": "964f392a-9a7e-4309-b4dc-1240202bbd2c",
@@ -5430,6 +6250,32 @@
    "state": "applied",
    "winner": "away"
   },
+  "9fe6534f-01c9-4a6c-9b19-5e23ecc004aa": {
+   "awayMp": "0ad4c98f-d936-42bd-af22-3769eb2a68db",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0615",
+   "homeMp": "90a04c33-ca6a-4793-9e11-fcef08a2d84b",
+   "homeScore": 52,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "a02be147-61bc-451f-9b58-417708b256be": {
+   "awayMp": "e4cc023f-3587-48c9-8e9b-cdcd87d241d2",
+   "awayScore": 83,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0616",
+   "homeMp": "f117d8c6-ebb1-4a54-b022-edfebaa10ba9",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "a03b0b69-2120-4735-a85e-ebf0731ecf4e": {
    "awayMp": "c8a0ac9a-7572-4fdd-9f8a-9e255b8ce6c2",
    "awayScore": 24,
@@ -5509,6 +6355,31 @@
    "state": "applied",
    "winner": "away"
   },
+  "a140a50c-0f0e-441d-b81b-55d07e541a81": {
+   "awayMp": "c2600eb3-2dff-45a0-86db-2986cfec0f45",
+   "awayScore": 31,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "cda7f154-abc2-4fbf-bc01-cb4e9db62532",
+   "homeScore": 78,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "a1ad585f-f71f-4e50-951b-ba2f8fa86c07": {
+   "awayMp": "c8a0ac9a-7572-4fdd-9f8a-9e255b8ce6c2",
+   "awayScore": 56,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0617",
+   "homeMp": "8d244a08-b8e8-474f-9dd6-d6113e945d5f",
+   "homeScore": 51,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "a1fc248c-b752-47cc-adfd-10e1c50effd6": {
    "awayMp": "183b2db7-2d68-484f-bc71-eba92d1d5b52",
    "awayScore": 64,
@@ -5534,6 +6405,32 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "a2cdd4c5-0ff9-4a34-a3ad-fada0a74bce2": {
+   "awayMp": "1db4997f-5ad2-429b-818d-22e305522eb6",
+   "awayScore": 47,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0568",
+   "homeMp": "ffa4802a-e219-4a14-b9f6-4b2e86b1231b",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "a2ddbd4d-f009-4b4e-8f0f-18b6e656c25d": {
+   "awayMp": "06071fef-e13f-42c2-a95f-eaad4f8514e3",
+   "awayScore": 75,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0576",
+   "homeMp": "6dd858cf-ab67-4d16-b76e-a503fd0d5edf",
+   "homeScore": 26,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
   },
   "a2de15a5-0ad6-483d-b421-3f5e74556570": {
    "awayMp": "3d18de75-7b1c-4718-8c5e-3330e535196d",
@@ -5588,6 +6485,19 @@
    "verified": true,
    "winner": "away"
   },
+  "a39f19a6-4ec5-4421-8060-3c28e262d3fc": {
+   "awayMp": "7722f152-2671-47e9-b3df-75a4af55fc88",
+   "awayScore": 72,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0655",
+   "homeMp": "3c608177-a9bd-42fe-ac01-af74ae033cbe",
+   "homeScore": 39,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "a3ff9f45-af21-426c-9df3-a461dd7becf6": {
    "awayMp": "b6cf97bc-a324-4c1a-90e5-0e75f34eb7d7",
    "awayScore": 74,
@@ -5624,6 +6534,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "home"
+  },
+  "a525542f-7552-434c-86b0-0e5e8133678f": {
+   "awayMp": "90498e85-02fa-4f0c-85a2-507a615c6d7c",
+   "awayScore": 46,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0577",
+   "homeMp": "5bb10f7a-8de2-45c0-8ed3-53e770f8ab43",
+   "homeScore": 63,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "home"
   },
   "a52e85e8-35d7-4057-b537-582995126e04": {
@@ -5772,6 +6695,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "a6ef6f54-064c-4ec4-bbe1-033d2a7255ba": {
+   "awayMp": "f2f44d27-9fd9-4e9b-bbe3-9544f570ad13",
+   "awayScore": 39,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0619",
+   "homeMp": "72508cec-1113-4900-a0b6-c10b747e03f2",
+   "homeScore": 43,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "a715aace-495c-46ca-8d7a-17e13a34f126": {
    "awayMp": "db4bd301-8617-4018-a1a8-9fd2d3c02de3",
    "awayScore": 37,
@@ -5886,6 +6822,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "a8e1312b-b5ee-4b3a-b33e-5d3fe19d620f": {
+   "awayMp": "2a8800e3-96ae-48e3-9617-50640468b08d",
+   "awayScore": 38,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0621",
+   "homeMp": "fab51e5e-c717-4c56-b6ad-40ed396d96b9",
+   "homeScore": 65,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "a8f3523c-f3d1-46e2-b777-6c734e74d997": {
    "awayMp": "c9ec9faa-7b39-4837-90db-cae853d49f71",
    "awayScore": 65,
@@ -5914,6 +6863,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "a98f3b6b-8755-4169-910d-0f8b992d7125": {
+   "awayMp": "2dd8ccec-6d41-49e3-8f35-516825ce8133",
+   "awayScore": 50,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0589",
+   "homeMp": "b55e26cc-a649-4336-b869-d7e8141cda2b",
+   "homeScore": 68,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "aa9f1b1a-c595-47fd-9366-f6a73077fa08": {
    "awayMp": "b3023fc0-d7c8-4d24-be43-69026ef92175",
    "awayScore": 75,
@@ -5925,6 +6887,18 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "home"
+  },
+  "aad7d00a-2f05-466c-a4ac-cabef9281ed5": {
+   "awayMp": "227016ec-21ba-4049-a1b3-4577c13654f2",
+   "awayScore": 84,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "2f6889b1-4fc5-4526-9c02-ccfe1bf43342",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "aae0857c-fda6-4d6a-afb6-419585e589fa": {
    "awayMp": "976996fb-f244-4170-8db0-33598694576b",
@@ -5967,6 +6941,31 @@
    "state": "applied",
    "winner": "home"
   },
+  "abd5cb3e-3da1-4191-ba1d-03cc1fd8d42c": {
+   "awayMp": "04c6ef2e-20e8-479d-829e-63a6cea877c5",
+   "awayScore": 67,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "af3d14c3-3846-40f2-9285-8198116bf308",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "abec89c9-ea84-4d15-b205-a8e7ca74a891": {
+   "awayMp": "014fe3fb-bf05-41de-aa9c-5fa57cf427e5",
+   "awayScore": 40,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0622",
+   "homeMp": "a10e8f3d-a22d-4992-aaa1-2e0d3fe69f46",
+   "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "ac911765-babc-48c0-84c6-c57051ed5221": {
    "awayMp": "e0e46121-dc49-420b-89cc-bdd9e747bdf2",
    "awayScore": 58,
@@ -5992,6 +6991,32 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "ad1e4d7d-507c-4953-9791-948f89d4a988": {
+   "awayMp": "9883cc59-20f5-4e9c-a0b7-5b8e751a1bba",
+   "awayScore": 44,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0656",
+   "homeMp": "9e17c45c-a757-4bbf-a441-d52c812a8c76",
+   "homeScore": 31,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "ad6d2a0b-fde7-4b57-a097-ab975fe0e410": {
+   "awayMp": "7b0379aa-f63f-4463-96c6-6bdc32b0c4d4",
+   "awayScore": 34,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0623",
+   "homeMp": "5bf8e293-ee1b-4f2d-ae53-f004cbb0d169",
+   "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "addf588d-0bf2-4236-89ca-6171e60ef493": {
    "awayMp": "cb9110c4-eb40-491c-afea-21fef7320349",
@@ -6248,6 +7273,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "b4a4d386-ffe2-4ef1-9059-3b8da68e8d9f": {
+   "awayMp": "4b3f6bc0-cad9-45fe-a6c1-b633ec84e4c7",
+   "awayScore": 72,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0624",
+   "homeMp": "df98dd77-5218-4399-89ff-41312a56d302",
+   "homeScore": 14,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "b4b05dbc-1efa-437b-9010-04b59076bcae": {
    "awayMp": "123a13a1-adc2-44ae-9e9d-19140579cbd9",
    "awayScore": 70,
@@ -6336,6 +7374,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "b56e396a-8124-4d4a-9bca-c8dd7ca64cfa": {
+   "awayMp": "fdb8e179-2bef-4ec1-a767-bf58e3303df3",
+   "awayScore": 59,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0578",
+   "homeMp": "4d811f65-8691-4681-9eed-e1c1801edcf3",
+   "homeScore": 69,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "b59919d7-8892-4c5c-9c8a-891c3daf1e39": {
    "awayMp": "2eeb5eda-4b5e-4353-bf46-59c7fd317bd7",
    "awayScore": 64,
@@ -6415,6 +7466,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "b67e275d-6b18-4ec4-a40d-803aa49ad577": {
+   "awayMp": "67d17436-cc83-4a30-ac03-b1eac8974fe3",
+   "awayScore": 52,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0625",
+   "homeMp": "98260602-b0a3-4f0d-ae6c-64df6713420b",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "b6a37d4e-cdb1-4ebf-8948-6402472c838e": {
    "awayMp": "963da9b2-82ab-4016-85e0-6dd1635be30c",
    "awayScore": 18,
@@ -6467,6 +7531,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "b730e4c0-1186-49cf-b759-92319a15c780": {
+   "awayMp": "1fa09aea-13ae-4f68-a204-4cedc7e91929",
+   "awayScore": 27,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "23f934a6-897f-40d7-a71c-7dc52a5a2849",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "pending",
+   "winner": "home"
+  },
   "b770b075-71b2-4777-8b02-42212203fe88": {
    "awayMp": "ac8eadd6-1c15-4b65-92d4-1678577fa597",
    "awayScore": 57,
@@ -6475,6 +7551,19 @@
    "gameId": "va26-0322",
    "homeMp": "a8f0df6b-435f-46f4-bd5f-40e0021227c0",
    "homeScore": 83,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "b790393b-4a10-46ea-92dd-63bf7b9e19c4": {
+   "awayMp": "b374fbb9-aa94-4206-8df9-9695c80bfb25",
+   "awayScore": 63,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0642",
+   "homeMp": "fb812ad4-5cb4-4b03-b58e-6938c88e63a2",
+   "homeScore": 68,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -6649,6 +7738,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "be1f6e88-96d3-4483-b194-65df2b6379fd": {
+   "awayMp": "681cab7a-9102-43b4-899a-aaea6ceb0441",
+   "awayScore": 70,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0657",
+   "homeMp": "091733d9-ae0c-4db0-b23a-090f96d8959f",
+   "homeScore": 34,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "be4c30d3-056e-4b42-8c41-942e97ba306c": {
    "awayMp": "0946ed68-e7cc-4075-99ac-4d03d188c8ad",
    "awayScore": 72,
@@ -6675,6 +7777,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "bf9ba4e6-d92c-48e9-a1ed-aa421b8ebbf6": {
+   "awayMp": "b44a0b92-f3ae-450d-a42e-a641074e86b0",
+   "awayScore": 45,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0626",
+   "homeMp": "b34be030-4864-4cca-9cd6-b0628c085f3d",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "c0177c22-4187-4fe5-8edb-9a40d06a4d11": {
    "awayMp": "c1f2d090-3bc4-49c7-b1d8-79d038efc13b",
    "awayScore": 52,
@@ -6699,14 +7814,39 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "c03b83fb-dd48-4b6e-b7e2-fa6f9de0074e": {
+   "awayMp": "d2d8f076-b5b0-403e-9545-e04e235e7aa2",
+   "awayScore": 62,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "ecf0443b-c238-4663-8bdf-25ae230f50ec",
+   "homeScore": 77,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "c0420702-c4c3-47da-a005-c38803b301d3": {
    "awayMp": "1818ed57-e296-4311-9b33-9c8c1b85930e",
-   "awayScore": 51,
+   "awayScore": 57,
    "date": "2026-12-07",
    "forfeit": false,
    "gameId": "va26-0555",
    "homeMp": "c7c42c86-ddbe-419b-ad38-9fa2b7d6ae4a",
    "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "c0506465-b948-403c-a524-28994fd44e57": {
+   "awayMp": "1100f657-01f4-4cf6-a161-cc8ddd10a17d",
+   "awayScore": 62,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0627",
+   "homeMp": "834aaedc-5781-4e4c-b208-95047a7aecd7",
+   "homeScore": 40,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -6920,6 +8060,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "c70a5608-0b55-4e85-9625-e13ab8214d30": {
+   "awayMp": "7cdab124-6a9e-4cf7-9283-e2d2a87e5064",
+   "awayScore": 0,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0629",
+   "homeMp": "0b04e480-b414-47b2-9f10-46805ea2990b",
+   "homeScore": 5,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "c7198385-d463-4956-ae05-94b1a751c156": {
    "awayMp": "284e2e0c-c907-4c61-8cae-2ac4d7eba1ea",
    "awayScore": 12,
@@ -6999,6 +8152,18 @@
    "state": "applied",
    "verified": true,
    "winner": "away"
+  },
+  "ca0c53c5-adce-42c6-8407-3ecbf5ef4822": {
+   "awayMp": "f9df33e7-110d-4867-ae55-ae4077601ea6",
+   "awayScore": 44,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "a5521705-9082-4965-9159-7e46e118ac85",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "cb13f4d4-9929-4c0e-bbbc-f6e1edccca1c": {
    "awayMp": "c1f2d090-3bc4-49c7-b1d8-79d038efc13b",
@@ -7273,6 +8438,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "d18f4f2f-8747-4fcc-a299-49f1403647ef": {
+   "awayMp": "a6c3e255-0144-4a60-af4b-7a6fccf61329",
+   "awayScore": 96,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "va26-0525",
+   "homeMp": "c4ad9cc2-ff6b-4ae5-8a25-cc1f4ea4f18f",
+   "homeScore": 74,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "d1fa0c75-39d7-489d-8028-57cf66b5ceae": {
    "awayMp": "183b2db7-2d68-484f-bc71-eba92d1d5b52",
    "awayScore": 36,
@@ -7376,6 +8554,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "away"
+  },
+  "d411ec2c-c62f-48e2-a8c8-c05e3d9d6fef": {
+   "awayMp": "787935f3-6a94-48aa-9e9f-a1964f832b70",
+   "awayScore": 74,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0630",
+   "homeMp": "e2e2abc2-fc37-4b51-be4c-94d26ca587dd",
+   "homeScore": 30,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "away"
   },
   "d440766e-3e2b-45cf-976a-4caf591c9f43": {
@@ -7504,6 +8695,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "d8b422ee-bb2b-4055-a1e6-3f824add8fd6": {
+   "awayMp": "3c2c88fe-29e1-41ff-ba9f-2fd2902b92dd",
+   "awayScore": 39,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0658",
+   "homeMp": "e85793d3-1b5c-46f7-b5a9-83b61fd96320",
+   "homeScore": 69,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "d90af90c-8436-4330-bad0-2bba9059ff5e": {
    "awayMp": "e2e2abc2-fc37-4b51-be4c-94d26ca587dd",
    "awayScore": 24,
@@ -7569,6 +8773,44 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "d9fe30a9-8460-4fb6-b3f5-5de5825aceef": {
+   "awayMp": "ab26970f-b0d2-44fd-8ffb-fb6049c88787",
+   "awayScore": 43,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0569",
+   "homeMp": "56669403-591a-4d2b-8aac-1da11a9b81b7",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "da9d1961-ef06-414c-83a6-a50e2dbbd7c3": {
+   "awayMp": "ee567996-0b1f-40b4-9e7d-f353382b6866",
+   "awayScore": 38,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0590",
+   "homeMp": "976996fb-f244-4170-8db0-33598694576b",
+   "homeScore": 36,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "db130afe-2f4a-405c-81f8-bf713e726ea1": {
+   "awayMp": "bd47e24e-b7b9-491d-be66-e5d15c626214",
+   "awayScore": 42,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "a1aab01c-ad50-4e4e-b2d3-af756f7db15e",
+   "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "home"
   },
   "db408c05-ce29-48a6-8ad0-215d5b023945": {
@@ -7764,6 +9006,31 @@
    "state": "applied",
    "winner": "home"
   },
+  "e0d93ce8-0f58-41e9-97df-69edf188b0e7": {
+   "awayMp": "3565004b-1ae2-45ec-9f79-bf9ac072f579",
+   "awayScore": 76,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0659",
+   "homeMp": "b9607da7-361b-445f-a51e-84fd14bf08b8",
+   "homeScore": 65,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "e17b0051-f6ce-4be6-b2ec-947bdcdabfe3": {
+   "awayMp": "6e62659f-e724-4712-b35c-bac15b9ba000",
+   "awayScore": 49,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "homeMp": "52f78406-4aac-4f16-a8e9-8303290f961b",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "e17bcaab-f373-4ec2-a384-73436600b2a4": {
    "awayMp": "96bd1999-2d1b-4ceb-83d7-69ab35d515df",
    "awayScore": 64,
@@ -7826,6 +9093,19 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "e40f21df-b72e-402b-a772-c1faef9d0ba4": {
+   "awayMp": "1150caf6-008f-4a5c-b7a1-b820cee37c44",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0631",
+   "homeMp": "bf24761d-bbda-4d48-8424-85d56c775712",
+   "homeScore": 71,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "e472a1a1-c3d4-47f5-a3c7-f42024dd5034": {
    "awayMp": "969db50c-b130-4f03-853f-aadcc47d406c",
@@ -7951,6 +9231,19 @@
    "gameId": "va26-0103",
    "homeMp": "586633b8-ab41-42c3-940c-f02b1e0e1ec4",
    "homeScore": 66,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "e72166c7-7786-4019-9999-3b733deb2dd1": {
+   "awayMp": "367727e1-5ede-42cf-b402-3decb816a640",
+   "awayScore": 37,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0663",
+   "homeMp": "e0e46121-dc49-420b-89cc-bdd9e747bdf2",
+   "homeScore": 46,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -8324,6 +9617,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "ee2b3572-5659-43a8-ad3e-5b7d8e22a36e": {
+   "awayMp": "dd49f49d-9ab1-4896-9ca1-51a3d0f4da29",
+   "awayScore": 52,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0660",
+   "homeMp": "8b4823ea-2eb7-4eaf-a7ab-45eadca1917b",
+   "homeScore": 60,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "ee683c31-93d2-4e9c-934a-f0b62f231e36": {
    "awayMp": "a3480ccc-7666-4871-8cd1-d905d8750165",
    "awayScore": 70,
@@ -8336,6 +9642,32 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "ee96fd51-073a-49a6-af7e-164c979f7e26": {
+   "awayMp": "2fddd361-cb3a-46c8-8112-8be54db10f45",
+   "awayScore": 37,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0579",
+   "homeMp": "63482fc2-8471-481c-bb03-0dd646fc29ba",
+   "homeScore": 41,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "eebdd933-e803-442f-b355-c499767d1e7d": {
+   "awayMp": "ccdc6865-c234-4e9a-8109-e3ce6829f8cb",
+   "awayScore": 55,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0633",
+   "homeMp": "5431fbfb-c956-40e3-855e-88a5a72075e5",
+   "homeScore": 65,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "eeed184a-d2e8-40b5-b7a6-e0c77d5409b4": {
    "awayMp": "a3c4a58d-5118-4e45-b238-7a6ef8eeb912",
@@ -8466,6 +9798,19 @@
    "verified": true,
    "winner": "away"
   },
+  "f1f71b57-96c5-42ee-b4bc-844110d7222d": {
+   "awayMp": "d4533a82-41af-4d0f-b5ab-9d8a1b09dcc5",
+   "awayScore": 76,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0634",
+   "homeMp": "b76f0af4-c064-4952-87e0-3805f72f8935",
+   "homeScore": 26,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "f25472df-81f9-40ec-b751-b5dd499266a9": {
    "awayMp": "c6222a6d-cff1-4b29-a6c5-e33e0df0a9ec",
    "awayScore": 33,
@@ -8594,6 +9939,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "f74d9808-5c67-4859-9d27-919bce09d747": {
+   "awayMp": "e9aa2d66-2871-4fa0-93ce-f71cc87548ea",
+   "awayScore": 53,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0570",
+   "homeMp": "c545a89e-8c5e-444d-8b96-aacb9f0c47e4",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "f7554514-abba-48cd-8d5d-1fa0ef47822a": {
    "awayMp": "5aa17222-00ec-47b6-b757-a8723bd60c8d",
    "awayScore": 62,
@@ -8615,6 +9973,19 @@
    "gameId": "va26-0414",
    "homeMp": "88496cb8-505e-4a70-94b7-3d95b3f8e8d2",
    "homeScore": 70,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "f841b48f-6ac6-418a-9e19-28809efb98d6": {
+   "awayMp": "fa9173ff-4fac-4368-8d29-477a932a13a5",
+   "awayScore": 36,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0591",
+   "homeMp": "34470d87-a0cd-4334-8438-eb760d83da0d",
+   "homeScore": 58,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -8699,6 +10070,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "f9c4e927-1899-4169-988c-4e7062ffc1ea": {
+   "awayMp": "19975a3a-384a-4453-aa70-68cf3ebea0bb",
+   "awayScore": 25,
+   "date": "2026-12-08",
+   "forfeit": false,
+   "gameId": "va26-0635",
+   "homeMp": "eb0e6229-cd44-426a-b7b3-744787283e3d",
+   "homeScore": 77,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "fa02e147-bb42-490c-a677-a193e51e6c4a": {
    "awayMp": "aaf5c294-1372-47d3-8f9c-2a3db48df704",
