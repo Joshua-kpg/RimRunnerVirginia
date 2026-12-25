@@ -13989,6 +13989,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "a264cbdf-0864-4fa3-8a7d-b6ecda612a37": {
+   "awayMp": "fab51e5e-c717-4c56-b6ad-40ed396d96b9",
+   "awayScore": 52,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "va26-1445",
+   "homeMp": "3ab6c8ed-e855-43ac-8e46-b87bd512c740",
+   "homeScore": 60,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "a2bf5325-aab7-4193-a81e-56452faf3431": {
    "awayMp": "8c4dedba-b9a7-4e7e-8f26-620372fae26c",
    "awayScore": 52,
