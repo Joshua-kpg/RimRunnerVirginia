@@ -19852,6 +19852,21 @@
    "state": "applied",
    "winner": "home"
   },
+  "c5fb2575-d6fc-4c22-9b46-c88b61072494": {
+   "awayMp": "cbcd9543-4c5a-4e99-a6ef-cd4e71cdb113",
+   "awayScore": 43,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "va26-x174",
+   "gameType": "non-conference",
+   "homeMp": "8c4dedba-b9a7-4e7e-8f26-620372fae26c",
+   "homeScore": 53,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "c638a1c5-419b-42cf-9369-b5b0df992ebe": {
    "awayMp": "64c3d32c-3bc5-4ab7-ba77-4a84e77816fe",
    "awayScore": 75,
